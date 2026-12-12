@@ -1,0 +1,174 @@
+tap "anomalyco/tap"
+tap "bufbuild/buf"
+tap "cloudflare/cloudflare"
+tap "samtay/tui"
+tap "sikarugir-app/sikarugir", "https://github.com/Sikarugir-App/homebrew-sikarugir", trusted: true
+# Extract files from Microsoft cabinet files
+brew "cabextract"
+# GNU multiple precision arithmetic library
+brew "gmp"
+# C library for multiple-precision floating-point computations
+brew "mpfr"
+# Computational Geometry Algorithms Library
+brew "cgal"
+# Cloudflare Tunnel client (formerly Argo Tunnel)
+brew "cloudflared"
+# Cross-platform make
+brew "cmake"
+# Dependency manager for Cocoa projects
+brew "cocoapods"
+# Apjanke's fork of the classic cowsay project
+brew "cowsay"
+# Secure runtime for JavaScript and TypeScript
+brew "deno"
+# Platform keystore credential helper for Docker
+brew "docker-credential-helper"
+# Generate documentation for several programming languages
+brew "doxygen"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# Infamous electronic fortune-cookie generator
+brew "fortune"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# Quickly rewrite git repository history
+brew "git-filter-repo"
+# Git extension for versioning large files
+brew "git-lfs"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
+# Development kit for the Java programming language
+brew "openjdk"
+# Open-source build automation tool based on the Groovy and Kotlin DSL
+brew "gradle"
+# GNU troff text-formatting system
+brew "groff"
+# Like cURL, but for gRPC
+brew "grpcurl"
+# Toolkit for creating graphical user interfaces
+brew "gtk+3"
+# Kubernetes package manager
+brew "helm"
+# Client library for huggingface.co hub
+brew "hf"
+# Install and debug iPhone apps from the command-line
+brew "ios-deploy"
+# Julia installer and version multiplexer
+brew "juliaup"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node"
+# Interactive environments for writing and running code
+brew "jupyterlab"
+# Kubernetes command-line interface
+brew "kubernetes-cli"
+# Library to communicate with iOS devices natively
+brew "libimobiledevice"
+# Postgres C API library
+brew "libpq"
+# LLM inference in C/C++
+brew "llama.cpp"
+# Next-gen compiler infrastructure
+brew "llvm"
+# Powerful, lightweight programming language
+brew "lua"
+# Language Server for the Lua language
+brew "lua-language-server"
+# Package manager for the Lua programming language
+brew "luarocks"
+# Mac App Store command-line interface
+brew "mas"
+# Java-based project management
+brew "maven"
+# Tools for manipulating MSDOS files
+brew "mtools"
+# Text-based UI library
+brew "ncurses"
+# Free (GNU) replacement for the Pico text editor
+brew "nano"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
+# Single-player roguelike video game
+brew "nethack"
+# Port scanning utility for large networks
+brew "nmap"
+# Generate clients, server & docs from an OpenAPI spec (v2, v3)
+brew "openapi-generator"
+# Display the PID number for a given process name
+brew "pidof"
+# Package management made easy
+brew "pixi"
+# Object-relational database system
+brew "postgresql@18", restart_service: :changed, link: true
+# GNOME Python bindings (based on GObject Introspection)
+brew "pygobject3"
+# Python interface to Tcl/Tk
+brew "python-tk@3.14"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.12"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.13"
+# Generic machine emulator and virtualizer
+brew "qemu"
+# Cross-platform application and UI framework
+brew "qt"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Organize software neatly under a single directory tree (e.g. /usr/local)
+brew "stow"
+# Programmatically correct mistyped console commands
+brew "thefuck"
+# Terminal multiplexer
+brew "tmux"
+# Command-line unarchiving tools supporting multiple formats
+brew "unar"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Watch files and take action when they change
+brew "watchman"
+# Automatic workarounds for problems in Wine
+brew "winetricks"
+# GTK+ dialog boxes for the command-line
+brew "zenity"
+# OpenCode V2 - the AI coding agent for the terminal
+brew "anomalyco/tap/opencode-v2", trusted: true
+# OpenAI's coding agent that runs in your terminal
+cask "codex"
+# Brings the power of Copilot coding agent directly to your terminal
+cask "copilot-cli"
+# Terminal emulator as alternative to Apple's Terminal app
+cask "iterm2"
+# File system integration
+cask "macfuse"
+# Environment for statistical computing and graphics
+cask "r-app"
+# Video editor
+cask "shotcut"
+# Porting tool, to make Windows programs/games into native apps
+cask "sikarugir-app/sikarugir/sikarugir", trusted: true
+# PDF reader and note-taking application
+cask "skim"
+mas "Calculate84", id: 1459712793
+mas "GarageBand", id: 682658836
+mas "iMovie", id: 408981434
+mas "Keynote", id: 409183694
+mas "Numbers", id: 409203825
+mas "Pages", id: 409201541
+mas "TestFlight", id: 899247664
+mas "Xcode", id: 497799835
+uv "tavily-cli"
+uv "weasyprint"
+npm "@vtsls/language-server"
+npm "asyncapi-cli"
+npm "chrome-extension-cli"
+npm "eas-cli"
+npm "expo-cli"
+npm "freebuff"
+npm "netlify-cli"
+npm "next-clean"
+npm "pyright"
+npm "solc"
+npm "tmole"
+npm "typescript"
+npm "vercel"
