@@ -36,7 +36,7 @@ return {
                         { icon = " ", desc = "New File", action = "ene | startinsert", key = "n" },
                         { icon = "󱧶 ", desc = "Recent Files", action = ":lua Snacks.dashboard.pick('oldfiles')", key = "r" },
                         { icon = " ", desc = "Find File", action = ":lua Snacks.dashboard.pick('files')", key = "f" },
-                        { icon = "󰭷 ", desc = "Find Text", action = ":lua Snacks.dashboard.pick('live-grep')", key = "t" },
+                        { icon = "󰭷 ", desc = "Find Text", action = ":lua Snacks.dashboard.pick('grep')", key = "t" },
                         { icon = " ", desc = "Config", action = ":lua Snacks.dashboard.pick('files', { cwd = vim.fn.stdpath('config') })", key = "c" },
                         { icon = " ", desc = "Restore Session", section = "session", key = "s" },
                         { icon = "󰒲 ", desc = "Lazy", action = ":Lazy", key = "z", enabled = package.loaded.lazy ~= nil },
