@@ -42,7 +42,7 @@
             "models": {
                 "Qwen4-35B-A3B-Abliterated-IQ2_XXS": { "name": "Qwen 4 35B IQ2_XXS (local)" },
                 "Gemma4-12B-it-Abliterated-Q4_K_M": { "name": "Gemma 4 12B Q4_KM (local)" },
-                "Mellum-2.1-12B-A2.5B-Instruct_Q4_K_M": { "name": "Mellum 2.1 12B Q4_KM (local)" }
+                "Mellum2.1-12B-A2.5B-Instruct_Q4_K_M": { "name": "Mellum 2.1 12B Q4_KM (local)" }
             }
         }
     },
