@@ -40,9 +40,10 @@
                 "baseURL": "http://localhost:8080/v1"
             },
             "models": {
-                "Qwen4-35B-A3B-Abliterated-IQ2-XXS": { "name": "Qwen 4 35B IQ2_XXS (local)" },
-                "Gemma4-12B-it-Abliterated-Q4-KM": { "name": "Gemma 4 12B Q4_KM (local)" },
-                "Muse-Glimmer1.5-30B-Abliterated-IQ2-M": { "name": "Muse Glimmer 1.5 30B IQ2_M (local)" }
+                "Qwen4-35B-A3B-Abliterated-IQ2_XXS": { "name": "Qwen 4 35B IQ2_XXS (local)" },
+                "Gemma4-12B-it-Abliterated-Q4_K_M": { "name": "Gemma 4 12B Q4_KM (local)" },
+                "Mellum-2.1-12B-A2.5B-Instruct_Q4_K_M": { "name": "Mellum 2.1 12B Q4_KM (local)" },
+                "Ternary-Bonsai-2.5-27B-PQ2_0" : { "name": "Ternary Bonsai 2.5 27B PQ2_0 (local)" }
             }
         }
     },
