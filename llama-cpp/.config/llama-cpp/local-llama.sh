@@ -14,6 +14,6 @@ while [[ -z $(curl -sf http://127.0.0.1:8080/health | grep -E "\"status\"\s*:\s*
     sleep 1
 done
 
-open "http://127.0.0.1:8080"
+echo "Server is healthy. You can now access it at http://localhost:8080"
 
 wait "$llama_pid"
