@@ -20,16 +20,40 @@ return {
     -- Treesitter Syntax Highlighting (required for Rainbow Brackets)
     {
         "nvim-treesitter/nvim-treesitter",
-        branch = "master",
+        branch = "main",
         lazy = false,
         build = ":TSUpdate",
         config = function()
-            require("nvim-treesitter.configs").setup {
-                ensure_installed = { "lua", "python", "javascript", "html", "css", "json", "c", "cpp", "go" },
-                highlight = {
-                    enable = true,
+            local ts = require("nvim-treesitter")
+            ts.setup()
+            ts.install({ 
+            "lua", 
+            "python", 
+            "javascript", 
+            "html", 
+            "css", 
+            "json", 
+            "c", 
+            "cpp", 
+            "go" 
+            })
+
+            vim.api.nvim_create_autocmd("FileType", {
+                pattern = {
+                    "lua",
+                    "python",
+                    "javascript",
+                    "html",
+                    "css",
+                    "json",
+                    "c",
+                    "cpp",
+                    "go"
                 },
-            }
+                callback = function(args)
+                    pcall(vim.treesitter.start, args.buf)
+                end,
+            })
         end,
     },
 
