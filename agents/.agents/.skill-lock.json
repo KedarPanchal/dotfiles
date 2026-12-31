@@ -33,6 +33,16 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-28T18:11:18.496Z"
     },
+    "caveman": {
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
+      "installedAt": "2026-12-31T20:49:21.959Z",
+      "skillFolderHash": "b314dd99b2b8723aae2de5a22079914567f2e58f",
+      "skillPath": "skills/caveman/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
+      "updatedAt": "2026-12-31T20:49:21.959Z"
+    },
     "code-review": {
       "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "installedAt": "2026-12-28T18:11:18.496Z",
