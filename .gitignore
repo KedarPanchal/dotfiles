@@ -10,6 +10,7 @@ opencode/.config/opencode/package.json
 opencode/.config/opencode/package-lock.json
 opencode/.config/opencode/bun.lock
 opencode/.config/opencode/.gitignore
+opencode/.config/opencode/service.json
 
 # Secrets
 **/client_secret*.json
