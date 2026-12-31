@@ -196,6 +196,17 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-28T18:11:18.496Z"
     },
+    "karpathy-guidelines": {
+      "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+      "installedAt": "2026-12-31T20:56:28.703Z",
+      "pluginName": "andrej-karpathy-skills",
+      "skillFolderHash": "e119339197d600aa39a24fd7a95c946800c9c949",
+      "skillPath": "skills/karpathy-guidelines/SKILL.md",
+      "source": "multica-ai/andrej-karpathy-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/multica-ai/andrej-karpathy-skills.git",
+      "updatedAt": "2026-12-31T20:56:28.703Z"
+    },
     "ponytail": {
       "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
       "installedAt": "2026-12-28T18:15:14.498Z",
