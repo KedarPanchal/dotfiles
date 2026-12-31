@@ -377,6 +377,16 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-28T18:11:18.496Z"
     },
+    "using-git-worktrees": {
+      "commit": "9bec1a6c029b70270f5720f05044c10b18cfcb10",
+      "installedAt": "2026-12-31T20:44:34.824Z",
+      "skillFolderHash": "dd311fda80a1a074b601696719b612ff9bfc820a8b31a3acba6a4c46ed88ab44",
+      "skillPath": "skills/using-git-worktrees/SKILL.md",
+      "source": "sickn33/agentic-awesome-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/sickn33/agentic-awesome-skills.git",
+      "updatedAt": "2026-12-31T20:44:34.824Z"
+    },
     "wait-what": {
       "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "installedAt": "2026-12-28T18:11:18.496Z",
